@@ -58,3 +58,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-defense-workflow-engine) | [README](https://github.com/simoouahbiGHALINOA/eco-defense-workflow-engine#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-defense-workflow-engine/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Defense Workflow Engine** - ECO-SYS Defense project focused on workflow orchestration, maintained in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-defense-workflow-engine/](https://simoouahbighalinoa.github.io/eco-defense-workflow-engine/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
